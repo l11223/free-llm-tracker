@@ -1,0 +1,14 @@
+venv/
+.venv/
+.env
+.aider*
+*.pyc
+__pycache__/
+.pytest_cache/
+
+# Cache data (auto-generated, don't track)
+data/cache/*.json
+!data/cache/.gitkeep
+
+# IDE
+.vscode/
